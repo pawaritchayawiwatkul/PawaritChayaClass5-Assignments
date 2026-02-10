@@ -1,0 +1,38 @@
+======================================================================
+Transfer Learning Model Evaluation
+======================================================================
+
+Model path: models/cats_dogs_vgg16_transfer_final.h5
+Test data:  data/test
+
+Total params: 15,114,306
+Trainable params: 397,058
+Non-trainable params: 14,717,248
+
+model.evaluate() metrics:
+  loss: 0.428550
+  accuracy: 0.800000
+
+Summary metrics:
+  accuracy: 0.800000
+  macro_precision: 0.806250
+  macro_recall: 0.800000
+  macro_f1: 0.798974
+  weighted_precision: 0.806250
+  weighted_recall: 0.800000
+  weighted_f1: 0.798974
+
+Confusion Matrix:
+[[61  9]
+ [19 51]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        cats     0.7625    0.8714    0.8133        70
+        dogs     0.8500    0.7286    0.7846        70
+
+    accuracy                         0.8000       140
+   macro avg     0.8062    0.8000    0.7990       140
+weighted avg     0.8063    0.8000    0.7990       140
+
